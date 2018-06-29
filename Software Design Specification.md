@@ -5,9 +5,9 @@
 ### Main Product Features & Capabilities
 
 ## Related Documentation
-- [Risk Management](./inception#risk-management)
+- [Risk Management](./Project inception#risk-management)
 - [[user manual]]
-- [[sds]]
+- [[Software Design Specification]]
 - [[SDS Review Summary]]
 
 ## UML Modeling
