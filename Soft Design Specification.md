@@ -7,7 +7,7 @@
 ## Related Documentation
 - [Risk Management](Project-inception#risk-management)
 - [[user manual]]
-- [[Software-Design-Specification]]
+- [[Soft-Design-Specification]]
 - [[SDS-Review-Summary]]
 
 ## UML Modeling
