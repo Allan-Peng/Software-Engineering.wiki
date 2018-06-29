@@ -1,1 +1,1 @@
-Welcome to the Software-Engineering wiki!
+Welcome to the project-template wiki!
